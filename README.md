@@ -1,6 +1,6 @@
 # A Survey of Looped Transformers
 
-[![Paper](https://img.shields.io/badge/Paper-DOI-B31B1B?style=flat&logo=doi&logoColor=white)](https://doi.org/10.6084/m9.figshare.35397742) [![GitHub](https://img.shields.io/badge/GitHub-Papers_%26_Code-181717?style=flat&logo=github&logoColor=white)](#papers) [![Hugging Face](https://img.shields.io/badge/Hugging_Face-Models-FFD21E?style=flat&logo=huggingface&logoColor=FFD21E)](#open-source-models) [![Project Page](https://img.shields.io/badge/Project-Page-0969DA?style=flat&logo=googlechrome&logoColor=white)](docs/index.html) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey?style=flat)](LICENSE)
+[![Paper](https://img.shields.io/badge/Paper-DOI-B31B1B?style=flat&logo=doi&logoColor=white)](https://doi.org/10.6084/m9.figshare.35397742) [![GitHub](https://img.shields.io/badge/GitHub-Papers_%26_Code-181717?style=flat&logo=github&logoColor=white)](#papers) [![Hugging Face](https://img.shields.io/badge/Hugging_Face-Models-FFD21E?style=flat&logo=huggingface&logoColor=FFD21E)](#open-source-models) [![Project Page](https://img.shields.io/badge/Project-Page-0969DA?style=flat&logo=googlechrome&logoColor=white)](https://hoyant-su.github.io/Looped-Transformers/) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey?style=flat)](LICENSE)
 
 Papers, code, and Hugging Face checkpoints for *A Survey of Looped Transformers* ([Preprint](https://doi.org/10.6084/m9.figshare.35397742)).
 
