@@ -1,12 +1,12 @@
-# Looped Transformers
+# A Survey of Looped Transformers
 
-[![GitHub](https://img.shields.io/badge/GitHub-Papers_%26_Code-181717?style=flat&logo=github&logoColor=white)](#papers) [![Hugging Face](https://img.shields.io/badge/Hugging_Face-Models-FFD21E?style=flat&logo=huggingface&logoColor=FFD21E)](#open-source-models) [![Project Page](https://img.shields.io/badge/Project-Page-0969DA?style=flat&logo=googlechrome&logoColor=white)](docs/index.html) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey?style=flat)](LICENSE)
+[![Paper](https://img.shields.io/badge/Paper-DOI-B31B1B?style=flat&logo=doi&logoColor=white)](https://doi.org/10.6084/m9.figshare.35397742) [![GitHub](https://img.shields.io/badge/GitHub-Papers_%26_Code-181717?style=flat&logo=github&logoColor=white)](#papers) [![Hugging Face](https://img.shields.io/badge/Hugging_Face-Models-FFD21E?style=flat&logo=huggingface&logoColor=FFD21E)](#open-source-models) [![Project Page](https://img.shields.io/badge/Project-Page-0969DA?style=flat&logo=googlechrome&logoColor=white)](docs/index.html) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey?style=flat)](LICENSE)
 
-A curated collection of papers, official code repositories, and Hugging Face checkpoints on Looped Transformers.
+Papers, code, and Hugging Face checkpoints for *A Survey of Looped Transformers* ([Preprint](https://doi.org/10.6084/m9.figshare.35397742)).
 
 ## News
 
-- **[2026-12]** Released categorized paper links and open-source model checkpoints.
+- **[2026-12]** Released the [preprint](https://doi.org/10.6084/m9.figshare.35397742), paper links, and open-source model checkpoints.
 
 ## Overview
 
@@ -801,3 +801,18 @@ A curated collection of papers, official code repositories, and Hugging Face che
 <p align="center">
   <img src="assets/fig_roadmap.png" alt="Research Roadmap" width="100%">
 </p>
+
+## Citation
+
+If you find this survey helpful, please cite:
+
+```bibtex
+@misc{su2026looped,
+  title     = {A Survey of Looped Transformers},
+  author    = {Su, Haoyang},
+  year      = {2026},
+  publisher = {Figshare},
+  doi       = {10.6084/m9.figshare.35397742},
+  url       = {https://doi.org/10.6084/m9.figshare.35397742}
+}
+```

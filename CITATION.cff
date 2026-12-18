@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this survey or paper list, please cite it as below."
+title: "A Survey of Looped Transformers"
+authors:
+  - family-names: "Su"
+    given-names: "Haoyang"
+year: 2026
+type: article
+doi: "10.6084/m9.figshare.35397742"
+url: "https://figshare.com/articles/preprint/A_Survey_of_Looped_Transformers/35397742"
+repository-code: "https://github.com/Hoyant-Su/Looped-Transformers"
+license: CC-BY-4.0
