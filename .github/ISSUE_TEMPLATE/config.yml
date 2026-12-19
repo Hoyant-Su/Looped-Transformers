@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Interactive Searchable Portal
+    url: https://hoyant-su.github.io/Looped-Transformers/
+    about: Search all 670 cited works, 166 codebases, and 77 Hugging Face checkpoints before opening a proposal.
+  - name: Contribution & Authorship Policy
+    url: https://github.com/Hoyant-Su/Looped-Transformers/blob/main/CONTRIBUTING.md
+    about: Read the living-survey contribution tiers, PR workflow, and collaboration guidelines.

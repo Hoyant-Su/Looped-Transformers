@@ -6,7 +6,7 @@ Papers, code, and Hugging Face checkpoints for *A Survey of Looped Transformers*
 
 ## News
 
-- **[2026-12]** Released the [preprint](https://doi.org/10.6084/m9.figshare.35397742), paper links, and open-source model checkpoints.
+- **[2026-12]** Released the [preprint](https://doi.org/10.6084/m9.figshare.35397742), [Hugging Face Blog](https://huggingface.co/blog/Hoyant-Su/why-looped-transformer-papers-seem-to-contradict-e), [Flagship Checkpoints Collection](https://huggingface.co/collections/Hoyant-Su/looped-transformers-flagship-open-checkpoints-6b252fefc3201fe5275e9f6a), and [living-survey contribution guide](CONTRIBUTING.md).
 
 ## Overview
 
@@ -801,6 +801,13 @@ Papers, code, and Hugging Face checkpoints for *A Survey of Looped Transformers*
 <p align="center">
   <img src="assets/fig_roadmap.png" alt="Research Roadmap" width="100%">
 </p>
+
+## Contributing
+
+This repository is maintained as a living literature index alongside future revisions of the survey (same base DOI `10.6084/m9.figshare.35397742`).
+
+- **Propose a paper, checkpoint, or analytical note**: [open an issue](https://github.com/Hoyant-Su/Looped-Transformers/issues/new/choose) or submit a PR following [CONTRIBUTING.md](CONTRIBUTING.md). Accepted additions are indexed in the portal and credited in the Acknowledgements.
+- **Substantial collaborative extensions**: If you would like to co-author a new section or empirical benchmark for a major revision, please read the authorship guidelines in [CONTRIBUTING.md](CONTRIBUTING.md) and reach out before starting.
 
 ## Citation
 

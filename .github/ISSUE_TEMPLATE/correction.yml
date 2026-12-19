@@ -1,0 +1,20 @@
+name: Correction or Link Update
+description: Report a factual correction, classification fix, or updated code/Hugging Face checkpoint link.
+title: "[Correction] "
+labels: ["correction"]
+body:
+  - type: input
+    id: paper
+    attributes:
+      label: Paper / Section / Page Reference
+      placeholder: "e.g., Section 5.1 / Table 12 / Paper title"
+    validations:
+      required: true
+
+  - type: textarea
+    id: details
+    attributes:
+      label: What needs to be corrected or updated?
+      placeholder: "Describe the correction or provide the updated official GitHub / Hugging Face URL..."
+    validations:
+      required: true

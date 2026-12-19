@@ -1,0 +1,69 @@
+name: Propose a Paper or Analytical Note
+description: Suggest a missing or newly released paper, checkpoint, codebase, or analytical point for the living survey.
+title: "[Proposal] "
+labels: ["paper-proposal"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping keep *A Survey of Looped Transformers* up to date! Accepted entries are added to the repository & interactive portal and considered for the next survey revision (credited in Acknowledgements).
+
+  - type: input
+    id: title
+    attributes:
+      label: Paper Title & Link (arXiv / DOI / Venue)
+      placeholder: "e.g., Title (arXiv:2612.xxxxx)"
+    validations:
+      required: true
+
+  - type: input
+    id: assets
+    attributes:
+      label: Official Code / Hugging Face Checkpoint Links (optional)
+      placeholder: "https://github.com/... , https://huggingface.co/..."
+    validations:
+      required: false
+
+  - type: dropdown
+    id: pillar
+    attributes:
+      label: Primary Survey Pillar
+      options:
+        - "1. Theory, Expressivity, and Dynamical Systems"
+        - "2. Architecture, State Interfaces, and Modulation"
+        - "3. Training, Optimization, and Scaling Laws"
+        - "4. Inference, Adaptive Halting, and Test-Time Compute"
+        - "5. Systems, KV-Cache Compression, and Hardware"
+        - "6. Mechanistic Interpretability and Latent Reasoning"
+        - "7. Domain-Specialized and Cross-Modal Applications"
+        - "8. Benchmarks, Meta-Analyses, and Companion Surveys"
+        - "9. Safety, Monitorability, and Trustworthiness"
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: tradeoffs
+    attributes:
+      label: Relevant Coupled Trade-Off(s) (optional)
+      options:
+        - label: "Expressivity vs. static factual capacity per FLOP"
+        - label: "Repeated iteration vs. dynamical stability"
+        - label: "Static weight reuse vs. dynamic KV / serving memory"
+        - label: "Variable test-time depth vs. behavioral safety"
+
+  - type: textarea
+    id: rationale
+    attributes:
+      label: Why does this work fit the survey, and what should the next revision analyze?
+      description: Briefly describe the core mechanism, empirical finding, or open tension this paper adds (3-6 sentences is plenty).
+      placeholder: "Explain how this paper connects to the survey's taxonomy or trade-offs, and what key point should be discussed..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: bibtex
+    attributes:
+      label: BibTeX Entry (optional)
+      render: bibtex
+    validations:
+      required: false
