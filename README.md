@@ -33,6 +33,9 @@ Papers, code, and Hugging Face checkpoints for *A Survey of Looped Transformers*
 <a id="open-source-models"></a>
 ## Open-Source Models
 
+<details>
+<summary><strong>Expand 14 Flagship Open-Source Models</strong> (Huginn, Ouro, LoopCoder-V2, Loopie, Nanbeige, Mimir, Metis, Dory, ARLoop, HRM, TRM, LoopViT, Looped-DiT, recAMPLIFY)</summary>
+
 | Model | Year | Architecture | Release | Links |
 |---|:---:|---|---|---|
 | **Huginn-3.5B** | 2025 | 3.5B PCC (2+4+2) | BF16 & intermediate checkpoints, train/eval code | [![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2502.05171) [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/seal-rg/recurrent-pretraining) [![HF](https://img.shields.io/badge/HF-Model-FFD21E?style=flat-square&logo=huggingface&logoColor=FFD21E)](https://huggingface.co/tomg-group-umd/huginn-0125) |
@@ -50,13 +53,16 @@ Papers, code, and Hugging Face checkpoints for *A Survey of Looped Transformers*
 | **Looped-DiT** | 2026 | 260M looped diffusion core | Text-to-image diffusion checkpoints & code | [![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2609.40305) [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/OpenSenseNova/Looped-DiT) [![HF](https://img.shields.io/badge/HF-Model-FFD21E?style=flat-square&logo=huggingface&logoColor=FFD21E)](https://huggingface.co/collections/sensenova/looped-dit) [![Project](https://img.shields.io/badge/Project-0969DA?style=flat-square)](https://looped-dit.github.io) |
 | **recAMPLIFY** | 2026 | Recursive protein LM | Protein LM checkpoints & inference code | [![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2610.26747) [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/chandar-lab/AMPLIFY/tree/recamplify) [![Code](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/chandar-lab/AMPLIFY) [![HF](https://img.shields.io/badge/HF-Model-FFD21E?style=flat-square&logo=huggingface&logoColor=FFD21E)](https://huggingface.co/chandar-lab/recamplify) |
 
+</details>
+
 <a id="papers"></a>
 ## Papers
 
-<a id="sec-1"></a>
-### 1. Theory, Expressivity, and Dynamical Systems (88)
+Click any section below to expand its full paper table, or browse interactively on the [Project Page](https://hoyant-su.github.io/Looped-Transformers/).
 
-<sub>18 GitHub · 2 Hugging Face · <a href="#contents">Back to top ↑</a></sub>
+<a id="sec-1"></a>
+<details>
+<summary><strong>1. Theory, Expressivity, and Dynamical Systems (88)</strong> (18 GitHub · 2 Hugging Face)</summary>
 
 | Year | Paper | Venue | Links |
 |:---:|---|---|---|
@@ -149,10 +155,13 @@ Papers, code, and Hugging Face checkpoints for *A Survey of Looped Transformers*
 | 2016 | Value Iteration Networks<br><sub>Aviv Tamar et al.</sub> | <sub>Embodied · arXiv:1602.02867</sub> | [![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/1602.02867) [![HF Paper](https://img.shields.io/badge/HF-Paper-FFD21E?style=flat-square&logo=huggingface&logoColor=FFD21E)](https://huggingface.co/papers/1602.02867) |
 | 2016 | Neural GPUs Learn Algorithms<br><sub>Łukasz Kaiser & Ilya Sutskever</sub> | <sub>Language · ICLR (1511.08228)</sub> | [![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/1511.08228) [![HF Paper](https://img.shields.io/badge/HF-Paper-FFD21E?style=flat-square&logo=huggingface&logoColor=FFD21E)](https://huggingface.co/papers/1511.08228) |
 
-<a id="sec-2"></a>
-### 2. Architecture, State Interfaces, and Modulation (123)
+<p align="right"><a href="#contents">Back to top ↑</a></p>
 
-<sub>42 GitHub · 19 Hugging Face · <a href="#contents">Back to top ↑</a></sub>
+</details>
+
+<a id="sec-2"></a>
+<details>
+<summary><strong>2. Architecture, State Interfaces, and Modulation (123)</strong> (42 GitHub · 19 Hugging Face)</summary>
 
 | Year | Paper | Venue | Links |
 |:---:|---|---|---|
@@ -280,10 +289,13 @@ Papers, code, and Hugging Face checkpoints for *A Survey of Looped Transformers*
 | 2017 | Attention Is All You Need<br><sub>Ashish Vaswani et al.</sub> | <sub>Language · NeurIPS (1706.03762)</sub> | [![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/1706.03762) [![HF Paper](https://img.shields.io/badge/HF-Paper-FFD21E?style=flat-square&logo=huggingface&logoColor=FFD21E)](https://huggingface.co/papers/1706.03762) |
 | 2013 | Understanding Deep Architectures using a Recursive Convolutional Network<br><sub>David Eigen et al.</sub> | <sub>Vision/3D · arXiv:1312.1847</sub> | [![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/1312.1847) [![HF Paper](https://img.shields.io/badge/HF-Paper-FFD21E?style=flat-square&logo=huggingface&logoColor=FFD21E)](https://huggingface.co/papers/1312.1847) |
 
-<a id="sec-3"></a>
-### 3. Training, Optimization, and Scaling Laws (94)
+<p align="right"><a href="#contents">Back to top ↑</a></p>
 
-<sub>33 GitHub · 22 Hugging Face · <a href="#contents">Back to top ↑</a></sub>
+</details>
+
+<a id="sec-3"></a>
+<details>
+<summary><strong>3. Training, Optimization, and Scaling Laws (94)</strong> (33 GitHub · 22 Hugging Face)</summary>
 
 | Year | Paper | Venue | Links |
 |:---:|---|---|---|
@@ -382,10 +394,13 @@ Papers, code, and Hugging Face checkpoints for *A Survey of Looped Transformers*
 | 2020 | Pre-Trained Models for Heterogeneous Information Networks<br><sub>Yang Fang et al.</sub> | <sub>Code/Sci. · arXiv:2007.03184</sub> | [![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2007.03184) [![HF Paper](https://img.shields.io/badge/HF-Paper-FFD21E?style=flat-square&logo=huggingface&logoColor=FFD21E)](https://huggingface.co/papers/2007.03184) |
 | 2019 | An investigation of model-free planning<br><sub>Arthur Guez et al.</sub> | <sub>Language · arXiv:1901.03559</sub> | [![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/1901.03559) [![HF Paper](https://img.shields.io/badge/HF-Paper-FFD21E?style=flat-square&logo=huggingface&logoColor=FFD21E)](https://huggingface.co/papers/1901.03559) |
 
-<a id="sec-4"></a>
-### 4. Inference, Adaptive Halting, and Test-Time Compute (73)
+<p align="right"><a href="#contents">Back to top ↑</a></p>
 
-<sub>19 GitHub · 7 Hugging Face · <a href="#contents">Back to top ↑</a></sub>
+</details>
+
+<a id="sec-4"></a>
+<details>
+<summary><strong>4. Inference, Adaptive Halting, and Test-Time Compute (73)</strong> (19 GitHub · 7 Hugging Face)</summary>
 
 | Year | Paper | Venue | Links |
 |:---:|---|---|---|
@@ -463,10 +478,13 @@ Papers, code, and Hugging Face checkpoints for *A Survey of Looped Transformers*
 | 2016 | Adaptive Computation Time for Recurrent Neural Networks<br><sub>Alex Graves</sub> | <sub>Language · arXiv:1603.08983</sub> | [![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/1603.08983) [![HF Paper](https://img.shields.io/badge/HF-Paper-FFD21E?style=flat-square&logo=huggingface&logoColor=FFD21E)](https://huggingface.co/papers/1603.08983) [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ceyzaguirre4/adaptive_computation) |
 | 2016 | Learning to Reason With Adaptive Computation<br><sub>Mark Neumann et al.</sub> | <sub>Language · arXiv:1610.07647</sub> | [![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/1610.07647) [![HF Paper](https://img.shields.io/badge/HF-Paper-FFD21E?style=flat-square&logo=huggingface&logoColor=FFD21E)](https://huggingface.co/papers/1610.07647) |
 
-<a id="sec-5"></a>
-### 5. Systems, KV-Cache Compression, and Hardware (84)
+<p align="right"><a href="#contents">Back to top ↑</a></p>
 
-<sub>14 GitHub · 6 Hugging Face · <a href="#contents">Back to top ↑</a></sub>
+</details>
+
+<a id="sec-5"></a>
+<details>
+<summary><strong>5. Systems, KV-Cache Compression, and Hardware (84)</strong> (14 GitHub · 6 Hugging Face)</summary>
 
 | Year | Paper | Venue | Links |
 |:---:|---|---|---|
@@ -555,10 +573,13 @@ Papers, code, and Hugging Face checkpoints for *A Survey of Looped Transformers*
 | 2022 | EdgeFormer: A Parameter-Efficient Transformer for On-Device Seq2seq Generation<br><sub>Tao Ge et al.</sub> | <sub>Language · arXiv:2202.07959</sub> | [![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2202.07959) [![HF Paper](https://img.shields.io/badge/HF-Paper-FFD21E?style=flat-square&logo=huggingface&logoColor=FFD21E)](https://huggingface.co/papers/2202.07959) |
 | 2020 | A Generic Network Compression Framework for Sequential Recommender Systems<br><sub>Yang Sun et al.</sub> | <sub>Code/Sci. · arXiv:2004.13139</sub> | [![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2004.13139) [![HF Paper](https://img.shields.io/badge/HF-Paper-FFD21E?style=flat-square&logo=huggingface&logoColor=FFD21E)](https://huggingface.co/papers/2004.13139) |
 
-<a id="sec-6"></a>
-### 6. Mechanistic Interpretability and Latent Reasoning (69)
+<p align="right"><a href="#contents">Back to top ↑</a></p>
 
-<sub>15 GitHub · 5 Hugging Face · <a href="#contents">Back to top ↑</a></sub>
+</details>
+
+<a id="sec-6"></a>
+<details>
+<summary><strong>6. Mechanistic Interpretability and Latent Reasoning (69)</strong> (15 GitHub · 5 Hugging Face)</summary>
 
 | Year | Paper | Venue | Links |
 |:---:|---|---|---|
@@ -632,10 +653,13 @@ Papers, code, and Hugging Face checkpoints for *A Survey of Looped Transformers*
 | 2024 | Hopping Too Late: Exploring the Limitations of Large Language Models on Multi-Hop Queries<br><sub>Eden Biran et al.</sub> | <sub>Language · arXiv:2406.12775</sub> | [![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2406.12775) [![HF Paper](https://img.shields.io/badge/HF-Paper-FFD21E?style=flat-square&logo=huggingface&logoColor=FFD21E)](https://huggingface.co/papers/2406.12775) |
 | 2024 | From Explicit CoT to Implicit CoT: Learning to Internalize CoT Step by Step<br><sub>Yuntian Deng et al.</sub> | <sub>Language · arXiv:2405.14838</sub> | [![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2405.14838) [![HF Paper](https://img.shields.io/badge/HF-Paper-FFD21E?style=flat-square&logo=huggingface&logoColor=FFD21E)](https://huggingface.co/papers/2405.14838) |
 
-<a id="sec-7"></a>
-### 7. Domain-Specialized and Cross-Modal Applications (113)
+<p align="right"><a href="#contents">Back to top ↑</a></p>
 
-<sub>19 GitHub · 14 Hugging Face · <a href="#contents">Back to top ↑</a></sub>
+</details>
+
+<a id="sec-7"></a>
+<details>
+<summary><strong>7. Domain-Specialized and Cross-Modal Applications (113)</strong> (19 GitHub · 14 Hugging Face)</summary>
 
 | Year | Paper | Venue | Links |
 |:---:|---|---|---|
@@ -753,10 +777,13 @@ Papers, code, and Hugging Face checkpoints for *A Survey of Looped Transformers*
 | 2022 | MiniViT: Compressing Vision Transformers with Weight Multiplexing<br><sub>Jinnian Zhang et al.</sub> | <sub>Vision/3D · arXiv:2204.07154</sub> | [![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2204.07154) [![HF Paper](https://img.shields.io/badge/HF-Paper-FFD21E?style=flat-square&logo=huggingface&logoColor=FFD21E)](https://huggingface.co/papers/2204.07154) |
 | 2016 | Bridging the Gaps Between Residual Learning, Recurrent Neural Networks and Visual Cortex<br><sub>Qianli Liao & Tomaso Poggio</sub> | <sub>Vision/3D · arXiv:1604.03640</sub> | [![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/1604.03640) [![HF Paper](https://img.shields.io/badge/HF-Paper-FFD21E?style=flat-square&logo=huggingface&logoColor=FFD21E)](https://huggingface.co/papers/1604.03640) |
 
-<a id="sec-8"></a>
-### 8. Benchmarks, Meta-Analyses, and Companion Surveys (10)
+<p align="right"><a href="#contents">Back to top ↑</a></p>
 
-<sub>3 GitHub · 1 Hugging Face · <a href="#contents">Back to top ↑</a></sub>
+</details>
+
+<a id="sec-8"></a>
+<details>
+<summary><strong>8. Benchmarks, Meta-Analyses, and Companion Surveys (10)</strong> (3 GitHub · 1 Hugging Face)</summary>
 
 | Year | Paper | Venue | Links |
 |:---:|---|---|---|
@@ -771,10 +798,13 @@ Papers, code, and Hugging Face checkpoints for *A Survey of Looped Transformers*
 | 2025 | Universal Reasoning Model<br><sub>Zitian Gao et al.</sub> | <sub>Language · arXiv:2512.14693</sub> | [![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2512.14693) [![HF Paper](https://img.shields.io/badge/HF-Paper-FFD21E?style=flat-square&logo=huggingface&logoColor=FFD21E)](https://huggingface.co/papers/2512.14693) [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/UbiquantAI/URM) |
 | 2025 | Tiny Recursive Models on ARC-AGI-1: Inductive Biases, Identity Conditioning, and Test-Time Compute<br><sub>Antonio Roye-Azar et al.</sub> | <sub>Vision/3D · arXiv:2512.11847</sub> | [![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2512.11847) [![HF Paper](https://img.shields.io/badge/HF-Paper-FFD21E?style=flat-square&logo=huggingface&logoColor=FFD21E)](https://huggingface.co/papers/2512.11847) |
 
-<a id="sec-9"></a>
-### 9. Safety, Monitorability, and Trustworthiness (16)
+<p align="right"><a href="#contents">Back to top ↑</a></p>
 
-<sub>3 GitHub · 1 Hugging Face · <a href="#contents">Back to top ↑</a></sub>
+</details>
+
+<a id="sec-9"></a>
+<details>
+<summary><strong>9. Safety, Monitorability, and Trustworthiness (16)</strong> (3 GitHub · 1 Hugging Face)</summary>
 
 | Year | Paper | Venue | Links |
 |:---:|---|---|---|
@@ -795,6 +825,9 @@ Papers, code, and Hugging Face checkpoints for *A Survey of Looped Transformers*
 | 2026 | Multimodal Latent Reasoning via Hierarchical Visual Cues Injection<br><sub>Yiming Zhang et al.</sub> | <sub>Multimodal · arXiv:2602.05359</sub> | [![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2602.05359) [![HF Paper](https://img.shields.io/badge/HF-Paper-FFD21E?style=flat-square&logo=huggingface&logoColor=FFD21E)](https://huggingface.co/papers/2602.05359) |
 | 2026 | Loop as a Bridge: Can Looped Transformers Truly Link Representation Space and Natural Language Outputs?<br><sub>Guanxu Chen et al.</sub> | <sub>Language · arXiv:2601.10242</sub> | [![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2601.10242) [![HF Paper](https://img.shields.io/badge/HF-Paper-FFD21E?style=flat-square&logo=huggingface&logoColor=FFD21E)](https://huggingface.co/papers/2601.10242) |
 
+<p align="right"><a href="#contents">Back to top ↑</a></p>
+
+</details>
 
 ## Roadmap
 
