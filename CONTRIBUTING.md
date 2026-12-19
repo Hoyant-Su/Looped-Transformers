@@ -1,6 +1,6 @@
 # Contributing to *A Survey of Looped Transformers*
 
-This repository maintains the living literature index, open-source checkpoint directory, and revision pipeline for *A Survey of Looped Transformers* (permanent base DOI: [10.6084/m9.figshare.35397742](https://doi.org/10.6084/m9.figshare.35397742), which always resolves to the latest version).
+This repository maintains the literature index, open-source checkpoint directory, and ongoing updates for [*A Survey of Looped Transformers*](https://doi.org/10.6084/m9.figshare.35397742).
 
 Contributions from researchers and engineers working on looped or recurrent-depth models are very welcome.
 
@@ -27,12 +27,10 @@ If you prefer to submit a PR directly:
 
 Spotted an inaccurate summary detail, outdated benchmark number, misclassified paper, or new official code/HF link? Please open a [Correction / Link Update](https://github.com/Hoyant-Su/Looped-Transformers/issues/new?template=correction.yml) issue or submit a quick PR.
 
-## 3. Credit and Authorship Policy
+## 3. Credit and Authorship
 
-To keep credit transparent and consistent with standard academic norms:
-
-- **Acknowledgements & Contributors**: Accepted paper additions, checkpoint/codebase links, factual corrections, and short analytical proposals are incorporated into the catalog, the interactive portal, and upcoming survey revisions, with contributors credited in the repository history and the survey's Acknowledgements section. Adding a paper link, fixing errors, or writing a short summary of one's own work is acknowledged rather than co-authored.
-- **Substantial Collaborative Extensions (Co-Authorship)**: If you are interested in making a substantial contribution to a future major revision or journal version (for example, co-authoring a new systematic section, running a unified cross-model empirical benchmark, or contributing major formal derivations), **please email `hysu24@m.fudan.edu.cn` or open an issue before investing significant time**. That way we can align on scope, style, and co-authorship expectations upfront.
+- **Acknowledgements & Contributors**: Accepted paper additions, checkpoint/codebase links, factual corrections, and short analytical notes are incorporated into the catalog, interactive portal, and upcoming revisions, with contributors credited in the repository history and the survey's Acknowledgements section.
+- **Co-Authorship**: For major collaborative extensions in a future revision or journal version (such as co-authoring a new section, building a unified cross-model empirical benchmark, or contributing major formal derivations), **please email `hysu24@m.fudan.edu.cn` or open an issue before starting** so we can agree on scope and authorship upfront.
 
 ## License
 

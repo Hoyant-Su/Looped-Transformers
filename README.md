@@ -837,10 +837,10 @@ Click any section below to expand its full paper table, or browse interactively 
 
 ## Contributing
 
-This repository is maintained as a living literature index alongside future revisions of the survey (same base DOI `10.6084/m9.figshare.35397742`).
+This repository is maintained alongside future revisions of the survey.
 
 - **Propose a paper, checkpoint, or analytical note**: [open an issue](https://github.com/Hoyant-Su/Looped-Transformers/issues/new/choose) or submit a PR following [CONTRIBUTING.md](CONTRIBUTING.md). Accepted additions are indexed in the portal and credited in the Acknowledgements.
-- **Substantial collaborative extensions**: If you would like to co-author a new section or empirical benchmark for a major revision, please read the authorship guidelines in [CONTRIBUTING.md](CONTRIBUTING.md) and reach out before starting.
+- **Major collaborative extensions**: If you are interested in co-authoring a new section or benchmark for a future revision, see [CONTRIBUTING.md](CONTRIBUTING.md) and reach out before starting.
 
 ## Citation
 
