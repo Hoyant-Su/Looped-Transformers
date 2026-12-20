@@ -1,6 +1,6 @@
 {
   "title": "Looped Transformers",
-  "count": 670,
+  "count": 671,
   "papers": [
     {
       "bibkey": "tamar2016value",
@@ -8378,6 +8378,25 @@
       "hf_paper_url": "https://huggingface.co/papers/2612.26350",
       "github_urls": [],
       "github_stars": null,
+      "hf_urls": [],
+      "project_urls": []
+    },
+    {
+      "bibkey": "deng2023implicit",
+      "topic_id": 6,
+      "topic_name": "Mechanistic Interpretability and Latent Reasoning",
+      "title": "Implicit Chain of Thought Reasoning via Knowledge Distillation",
+      "authors": "Yuntian Deng, Kiran Prasad, Roland Fernandez, Paul Smolensky, Vishrav Chaudhary, Stuart Shieber",
+      "year": 2023,
+      "modality": "Language",
+      "venue": "arXiv:2311.01460",
+      "arxiv_id": "2311.01460",
+      "paper_url": "https://arxiv.org/abs/2311.01460",
+      "hf_paper_url": "https://huggingface.co/papers/2311.01460",
+      "github_urls": [
+        "https://github.com/da03/implicit_chain_of_thought"
+      ],
+      "github_stars": 152,
       "hf_urls": [],
       "project_urls": []
     },

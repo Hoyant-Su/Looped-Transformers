@@ -24,11 +24,11 @@ Papers, code, and Hugging Face checkpoints for *A Survey of Looped Transformers*
 | [3. Training, Optimization, and Scaling Laws](#sec-3) | 94 | 33 | 22 |
 | [4. Inference, Adaptive Halting, and Test-Time Compute](#sec-4) | 73 | 19 | 7 |
 | [5. Systems, KV-Cache Compression, and Hardware](#sec-5) | 84 | 14 | 6 |
-| [6. Mechanistic Interpretability and Latent Reasoning](#sec-6) | 69 | 15 | 5 |
+| [6. Mechanistic Interpretability and Latent Reasoning](#sec-6) | 70 | 16 | 5 |
 | [7. Domain-Specialized and Cross-Modal Applications](#sec-7) | 113 | 19 | 14 |
 | [8. Benchmarks, Meta-Analyses, and Companion Surveys](#sec-8) | 10 | 3 | 1 |
 | [9. Safety, Monitorability, and Trustworthiness](#sec-9) | 16 | 3 | 1 |
-| **Total** | **670** | **166** | **77** |
+| **Total** | **671** | **167** | **77** |
 
 <a id="open-source-models"></a>
 ## Open-Source Models
@@ -579,7 +579,7 @@ Click any section below to expand its full paper table, or browse interactively 
 
 <a id="sec-6"></a>
 <details>
-<summary><strong>6. Mechanistic Interpretability and Latent Reasoning (69)</strong> (15 GitHub · 5 Hugging Face)</summary>
+<summary><strong>6. Mechanistic Interpretability and Latent Reasoning (70)</strong> (16 GitHub · 5 Hugging Face)</summary>
 
 | Year | Paper | Venue | Links |
 |:---:|---|---|---|
@@ -652,6 +652,7 @@ Click any section below to expand its full paper table, or browse interactively 
 | 2025 | Continuous Thought Machines<br><sub>Luke Darlow et al.</sub> | <sub>Language · arXiv:2505.05522</sub> | [![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2505.05522) [![HF Paper](https://img.shields.io/badge/HF-Paper-FFD21E?style=flat-square&logo=huggingface&logoColor=FFD21E)](https://huggingface.co/papers/2505.05522) [![Project](https://img.shields.io/badge/Project-0969DA?style=flat-square)](https://pub.sakana.ai/ctm) |
 | 2024 | Hopping Too Late: Exploring the Limitations of Large Language Models on Multi-Hop Queries<br><sub>Eden Biran et al.</sub> | <sub>Language · arXiv:2406.12775</sub> | [![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2406.12775) [![HF Paper](https://img.shields.io/badge/HF-Paper-FFD21E?style=flat-square&logo=huggingface&logoColor=FFD21E)](https://huggingface.co/papers/2406.12775) |
 | 2024 | From Explicit CoT to Implicit CoT: Learning to Internalize CoT Step by Step<br><sub>Yuntian Deng et al.</sub> | <sub>Language · arXiv:2405.14838</sub> | [![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2405.14838) [![HF Paper](https://img.shields.io/badge/HF-Paper-FFD21E?style=flat-square&logo=huggingface&logoColor=FFD21E)](https://huggingface.co/papers/2405.14838) |
+| 2023 | Implicit Chain of Thought Reasoning via Knowledge Distillation<br><sub>Yuntian Deng et al.</sub> | <sub>Language · arXiv:2311.01460</sub> | [![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2311.01460) [![HF Paper](https://img.shields.io/badge/HF-Paper-FFD21E?style=flat-square&logo=huggingface&logoColor=FFD21E)](https://huggingface.co/papers/2311.01460) [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/da03/implicit_chain_of_thought) |
 
 <p align="right"><a href="#contents">Back to top ↑</a></p>
 
