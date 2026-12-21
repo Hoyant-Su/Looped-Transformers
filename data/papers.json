@@ -8412,8 +8412,10 @@
       "arxiv_id": "2405.14838",
       "paper_url": "https://arxiv.org/abs/2405.14838",
       "hf_paper_url": "https://huggingface.co/papers/2405.14838",
-      "github_urls": [],
-      "github_stars": null,
+      "github_urls": [
+        "https://github.com/da03/Internalize_CoT_Step_by_Step"
+      ],
+      "github_stars": 210,
       "hf_urls": [],
       "project_urls": []
     },
