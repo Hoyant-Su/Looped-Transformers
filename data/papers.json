@@ -1,6 +1,6 @@
 {
   "title": "Looped Transformers",
-  "count": 671,
+  "count": 672,
   "papers": [
     {
       "bibkey": "tamar2016value",
@@ -12131,6 +12131,23 @@
       "arxiv_id": "2612.20316",
       "paper_url": "https://arxiv.org/abs/2612.20316",
       "hf_paper_url": "https://huggingface.co/papers/2612.20316",
+      "github_urls": [],
+      "github_stars": null,
+      "hf_urls": [],
+      "project_urls": []
+    },
+    {
+      "bibkey": "li2026looplattice",
+      "topic_id": 5,
+      "topic_name": "Systems, KV-Cache Compression, and Hardware",
+      "title": "Pipelining the Loop Lattice: Exact Block-Speculative Decoding for Looped Language Models",
+      "authors": "Runguo Li, Zixiang Ni",
+      "year": 2026,
+      "modality": "Language",
+      "venue": "arXiv:2612.33353",
+      "arxiv_id": "2612.33353",
+      "paper_url": "https://arxiv.org/abs/2612.33353",
+      "hf_paper_url": "https://huggingface.co/papers/2612.33353",
       "github_urls": [],
       "github_stars": null,
       "hf_urls": [],

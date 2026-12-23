@@ -23,12 +23,12 @@ Papers, code, and Hugging Face checkpoints for *A Survey of Looped Transformers*
 | [2. Architecture, State Interfaces, and Modulation](#sec-2) | 123 | 42 | 19 |
 | [3. Training, Optimization, and Scaling Laws](#sec-3) | 94 | 33 | 22 |
 | [4. Inference, Adaptive Halting, and Test-Time Compute](#sec-4) | 73 | 19 | 7 |
-| [5. Systems, KV-Cache Compression, and Hardware](#sec-5) | 84 | 14 | 6 |
+| [5. Systems, KV-Cache Compression, and Hardware](#sec-5) | 85 | 14 | 6 |
 | [6. Mechanistic Interpretability and Latent Reasoning](#sec-6) | 70 | 17 | 5 |
 | [7. Domain-Specialized and Cross-Modal Applications](#sec-7) | 113 | 19 | 14 |
 | [8. Benchmarks, Meta-Analyses, and Companion Surveys](#sec-8) | 10 | 3 | 1 |
 | [9. Safety, Monitorability, and Trustworthiness](#sec-9) | 16 | 3 | 1 |
-| **Total** | **671** | **168** | **77** |
+| **Total** | **672** | **168** | **77** |
 
 <a id="open-source-models"></a>
 ## Open-Source Models
@@ -484,7 +484,7 @@ Click any section below to expand its full paper table, or browse interactively 
 
 <a id="sec-5"></a>
 <details>
-<summary><strong>5. Systems, KV-Cache Compression, and Hardware (84)</strong> (14 GitHub · 6 Hugging Face)</summary>
+<summary><strong>5. Systems, KV-Cache Compression, and Hardware (85)</strong> (14 GitHub · 6 Hugging Face)</summary>
 
 | Year | Paper | Venue | Links |
 |:---:|---|---|---|
@@ -507,6 +507,7 @@ Click any section below to expand its full paper table, or browse interactively 
 | 2026 | The Cost of Pruning Looped Language Models<br><sub>Aakash Kumar Nain et al.</sub> | <sub>Language · arXiv:2612.20448</sub> | [![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.20448) [![HF Paper](https://img.shields.io/badge/HF-Paper-FFD21E?style=flat-square&logo=huggingface&logoColor=FFD21E)](https://huggingface.co/papers/2612.20448) |
 | 2026 | MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design<br><sub>Yongjun He et al.</sub> | <sub>Language · arXiv:2612.15467</sub> | [![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.15467) [![HF Paper](https://img.shields.io/badge/HF-Paper-FFD21E?style=flat-square&logo=huggingface&logoColor=FFD21E)](https://huggingface.co/papers/2612.15467) |
 | 2026 | LoopDAS: Delta-Guided Activation Sparsity for Efficient Inference in Looped Language Models<br><sub>Zhaoxu Ding et al.</sub> | <sub>Language · arXiv:2612.15005</sub> | [![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.15005) [![HF Paper](https://img.shields.io/badge/HF-Paper-FFD21E?style=flat-square&logo=huggingface&logoColor=FFD21E)](https://huggingface.co/papers/2612.15005) |
+| 2026 | Pipelining the Loop Lattice: Exact Block-Speculative Decoding for Looped Language Models<br><sub>Runguo Li & Zixiang Ni</sub> | <sub>Language · arXiv:2612.33353</sub> | [![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.33353) [![HF Paper](https://img.shields.io/badge/HF-Paper-FFD21E?style=flat-square&logo=huggingface&logoColor=FFD21E)](https://huggingface.co/papers/2612.33353) |
 | 2026 | LoopDistill: Student-Aware Knowledge Distillation for Looped Language Models<br><sub>Yucheng Zhang et al.</sub> | <sub>Language · arXiv:2612.12385</sub> | [![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.12385) [![HF Paper](https://img.shields.io/badge/HF-Paper-FFD21E?style=flat-square&logo=huggingface&logoColor=FFD21E)](https://huggingface.co/papers/2612.12385) |
 | 2026 | LoopMax: Aggressive Speculative Decoding for Looped Transformers<br><sub>Haiquan Lu et al.</sub> | <sub>Language · arXiv:2612.11533</sub> | [![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.11533) [![HF Paper](https://img.shields.io/badge/HF-Paper-FFD21E?style=flat-square&logo=huggingface&logoColor=FFD21E)](https://huggingface.co/papers/2612.11533) |
 | 2026 | LoopSeer: Budgeted Forest Verification for Looped Mixture-of-Experts Language Models<br><sub>Muhan Xiao & Shijian Li</sub> | <sub>Language · arXiv:2612.10513</sub> | [![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.10513) [![HF Paper](https://img.shields.io/badge/HF-Paper-FFD21E?style=flat-square&logo=huggingface&logoColor=FFD21E)](https://huggingface.co/papers/2612.10513) |
