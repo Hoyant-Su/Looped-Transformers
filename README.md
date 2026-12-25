@@ -20,7 +20,7 @@ Papers, code, and Hugging Face checkpoints for *A Survey of Looped Transformers*
 | Topic | Papers | Code | HF |
 |---|---:|---:|---:|
 | [1. Theory, Expressivity, and Dynamical Systems](#sec-1) | 88 | 18 | 2 |
-| [2. Architecture, State Interfaces, and Modulation](#sec-2) | 123 | 42 | 19 |
+| [2. Architecture, State Interfaces, and Modulation](#sec-2) | 124 | 43 | 20 |
 | [3. Training, Optimization, and Scaling Laws](#sec-3) | 94 | 33 | 22 |
 | [4. Inference, Adaptive Halting, and Test-Time Compute](#sec-4) | 73 | 19 | 7 |
 | [5. Systems, KV-Cache Compression, and Hardware](#sec-5) | 85 | 14 | 6 |
@@ -28,16 +28,17 @@ Papers, code, and Hugging Face checkpoints for *A Survey of Looped Transformers*
 | [7. Domain-Specialized and Cross-Modal Applications](#sec-7) | 113 | 19 | 14 |
 | [8. Benchmarks, Meta-Analyses, and Companion Surveys](#sec-8) | 10 | 3 | 1 |
 | [9. Safety, Monitorability, and Trustworthiness](#sec-9) | 16 | 3 | 1 |
-| **Total** | **672** | **168** | **77** |
+| **Total** | **673** | **169** | **78** |
 
 <a id="open-source-models"></a>
 ## Open-Source Models
 
 <details>
-<summary><strong>Expand 14 Flagship Open-Source Models</strong> (Huginn, Ouro, LoopCoder-V2, Loopie, Nanbeige, Mimir, Metis, Dory, ARLoop, HRM, TRM, LoopViT, Looped-DiT, recAMPLIFY)</summary>
+<summary><strong>Expand 15 Flagship Open-Source Models</strong> (GLM-5.4, Huginn, Ouro, LoopCoder-V2, Loopie, Nanbeige, Mimir, Metis, Dory, ARLoop, HRM, TRM, LoopViT, Looped-DiT, recAMPLIFY)</summary>
 
 | Model | Year | Architecture | Release | Links |
 |---|:---:|---|---|---|
+| **GLM-5.4** | 2026 | ~754B Looped MoE (26+28×2+24, top-k reuse, cycle-1 SWA) | BF16 & FP8 weights, vLLM / SGLang / Transformers Day-0 | [![Blog](https://img.shields.io/badge/Blog-0969DA?style=flat-square)](https://z.ai/blog/glm-5.4) [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/zai-org/GLM-5) [![HF](https://img.shields.io/badge/HF-Model-FFD21E?style=flat-square&logo=huggingface&logoColor=FFD21E)](https://huggingface.co/zai-org/GLM-5.4) |
 | **Huginn-3.5B** | 2025 | 3.5B PCC (2+4+2) | BF16 & intermediate checkpoints, train/eval code | [![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2502.05171) [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/seal-rg/recurrent-pretraining) [![HF](https://img.shields.io/badge/HF-Model-FFD21E?style=flat-square&logo=huggingface&logoColor=FFD21E)](https://huggingface.co/tomg-group-umd/huginn-0125) |
 | **Ouro-1.4B / 2.6B** | 2025 | 1.4B & 2.6B looped core (R=4) | Base & Thinking weights, vLLM & SGLang | [![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2510.25741) [![HF](https://img.shields.io/badge/HF-Model-FFD21E?style=flat-square&logo=huggingface&logoColor=FFD21E)](https://huggingface.co/ByteDance/Ouro-2.6B) [![Project](https://img.shields.io/badge/Project-0969DA?style=flat-square)](https://ouro-llm.github.io) |
 | **LoopCoder-V2** | 2026 | 7B PLT code LM (R=2) | BF16 checkpoints, shared-KV sliding attention | [![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2606.18023) [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/CSJianYang/LoopCoder) [![HF](https://img.shields.io/badge/HF-Model-FFD21E?style=flat-square&logo=huggingface&logoColor=FFD21E)](https://huggingface.co/Multilingual-Multimodal-NLP/LoopCoder-V2) |
@@ -161,10 +162,11 @@ Click any section below to expand its full paper table, or browse interactively 
 
 <a id="sec-2"></a>
 <details>
-<summary><strong>2. Architecture, State Interfaces, and Modulation (123)</strong> (42 GitHub · 19 Hugging Face)</summary>
+<summary><strong>2. Architecture, State Interfaces, and Modulation (124)</strong> (43 GitHub · 20 Hugging Face)</summary>
 
 | Year | Paper | Venue | Links |
 |:---:|---|---|---|
+| 2026 | GLM-5.4: Toward Generalized Coding with Our First Loop Transformer<br><sub>GLM-5 Team (Z.ai)</sub> | <sub>Language · Z.ai Blog (Dec 2026)</sub> | [![Blog](https://img.shields.io/badge/Blog-0969DA?style=flat-square)](https://z.ai/blog/glm-5.4) [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/zai-org/GLM-5) [![HF](https://img.shields.io/badge/HF-Model-FFD21E?style=flat-square&logo=huggingface&logoColor=FFD21E)](https://huggingface.co/zai-org/GLM-5.4) |
 | 2026 | Solv3R: 3D Looped Transformer as a Multi-view Solver<br><sub>Jeong-gi Kwak et al.</sub> | <sub>Vision/3D · arXiv:2611.02857</sub> | [![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2611.02857) [![HF Paper](https://img.shields.io/badge/HF-Paper-FFD21E?style=flat-square&logo=huggingface&logoColor=FFD21E)](https://huggingface.co/papers/2611.02857) [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ubc-vision/solv3r) [![HF](https://img.shields.io/badge/HF-Model-FFD21E?style=flat-square&logo=huggingface&logoColor=FFD21E)](https://huggingface.co/jgkwak/solv3r) [![Project](https://img.shields.io/badge/Project-0969DA?style=flat-square)](https://ubc-vision.github.io/solv3r) |
 | 2026 | Think-at-Hard: Dynamic Looped Transformers for Improved Reasoning<br><sub>Tianyu Fu et al.</sub> | <sub>Language · ICML (2511.08577)</sub> | [![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2511.08577) [![HF Paper](https://img.shields.io/badge/HF-Paper-FFD21E?style=flat-square&logo=huggingface&logoColor=FFD21E)](https://huggingface.co/papers/2511.08577) [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/thu-nics/TaH) [![HF](https://img.shields.io/badge/HF-Model-FFD21E?style=flat-square&logo=huggingface&logoColor=FFD21E)](https://huggingface.co/collections/nics-efc/tah2) [![Project](https://img.shields.io/badge/Project-0969DA?style=flat-square)](https://fuvty.github.io/TaH_project_page) |
 | 2026 | Energy-Based Reasoners: Your Recurrent Reasoner Should Be an Energy-Based Model<br><sub>William Xingxu Chen et al.</sub> | <sub>Language · arXiv:2611.08977</sub> | [![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2611.08977) [![HF Paper](https://img.shields.io/badge/HF-Paper-FFD21E?style=flat-square&logo=huggingface&logoColor=FFD21E)](https://huggingface.co/papers/2611.08977) [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/wwillchen/ebr) [![HF](https://img.shields.io/badge/HF-Model-FFD21E?style=flat-square&logo=huggingface&logoColor=FFD21E)](https://huggingface.co/wxingxu/ebr) [![Project](https://img.shields.io/badge/Project-0969DA?style=flat-square)](https://energy-based-reasoners.github.io) |

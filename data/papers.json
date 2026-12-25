@@ -1,6 +1,6 @@
 {
   "title": "Looped Transformers",
-  "count": 672,
+  "count": 673,
   "papers": [
     {
       "bibkey": "tamar2016value",
@@ -12152,6 +12152,29 @@
       "github_stars": null,
       "hf_urls": [],
       "project_urls": []
+    },
+    {
+      "bibkey": "zai2026glm54",
+      "topic_id": 2,
+      "topic_name": "Architecture, State Interfaces, and Modulation",
+      "title": "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer",
+      "authors": "GLM-5 Team, Z.ai",
+      "year": 2026,
+      "modality": "Language",
+      "venue": "Z.ai Blog (Dec 2026)",
+      "arxiv_id": "",
+      "paper_url": "https://z.ai/blog/glm-5.4",
+      "hf_paper_url": "",
+      "github_urls": [
+        "https://github.com/zai-org/GLM-5"
+      ],
+      "github_stars": 7554,
+      "hf_urls": [
+        "https://huggingface.co/zai-org/GLM-5.4"
+      ],
+      "project_urls": [
+        "https://z.ai/blog/glm-5.4"
+      ]
     }
   ]
 }
