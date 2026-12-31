@@ -1,0 +1,202 @@
+{
+  "provenance": {
+    "torch": "2.16.0+cpu",
+    "device": "cpu",
+    "threads": 2,
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "repeats": 12,
+    "seed": 19
+  },
+  "fixtures": {
+    "uniform": {
+      "samples": 4,
+      "steps": [
+        {
+          "mean_q": 128,
+          "mean_k": 128,
+          "population_covariance": 0.0,
+          "exact_pairs": 65536,
+          "mean_product_pairs": 65536,
+          "padded_pair_slots": 65536,
+          "active_query_tokens": 512,
+          "active_key_tokens": 512,
+          "exact_flops": 234881024,
+          "mean_product_flops": 234881024,
+          "biomor_eq10_exact": 167772160
+        },
+        {
+          "mean_q": 64,
+          "mean_k": 64,
+          "population_covariance": 0.0,
+          "exact_pairs": 16384,
+          "mean_product_pairs": 16384,
+          "padded_pair_slots": 16384,
+          "active_query_tokens": 256,
+          "active_key_tokens": 256,
+          "exact_flops": 109051904,
+          "mean_product_flops": 109051904,
+          "biomor_eq10_exact": 75497472
+        },
+        {
+          "mean_q": 32,
+          "mean_k": 32,
+          "population_covariance": 0.0,
+          "exact_pairs": 4096,
+          "mean_product_pairs": 4096,
+          "padded_pair_slots": 4096,
+          "active_query_tokens": 128,
+          "active_key_tokens": 128,
+          "exact_flops": 52428800,
+          "mean_product_flops": 52428800,
+          "biomor_eq10_exact": 35651584
+        },
+        {
+          "mean_q": 16,
+          "mean_k": 16,
+          "population_covariance": 0.0,
+          "exact_pairs": 1024,
+          "mean_product_pairs": 1024,
+          "padded_pair_slots": 1024,
+          "active_query_tokens": 64,
+          "active_key_tokens": 64,
+          "exact_flops": 25690112,
+          "mean_product_flops": 25690112,
+          "biomor_eq10_exact": 17301504
+        }
+      ],
+      "exact_pairs": 87040,
+      "mean_product_pairs": 87040,
+      "padded_pair_slots": 87040,
+      "exact_flops": 422051840,
+      "mean_product_flops": 422051840,
+      "executed_padded_pair_slots": 87040,
+      "params": 196608,
+      "max_abs_output_difference": 0.0,
+      "compact_ms": [
+        12.494900999996617,
+        11.657429999985425,
+        13.094139000003224,
+        8.428283000000647,
+        8.551201999978275,
+        10.445004000018798,
+        11.995471999995289,
+        9.656566999979077,
+        8.237933999993174,
+        9.559668000008514,
+        21.553132999997615,
+        11.673546999986684
+      ],
+      "compact_median_ms": 11.051217000002111,
+      "padded_ms": [
+        8.448695999987876,
+        11.65030999999317,
+        16.09022200000254,
+        6.712419999985286,
+        7.586575000004814,
+        8.164583999985098,
+        9.863356000010981,
+        7.124261999990722,
+        7.456560999997919,
+        8.316919000009193,
+        11.406160999996473,
+        8.103916999999683
+      ],
+      "padded_median_ms": 8.240751499997145
+    },
+    "heterogeneous": {
+      "samples": 4,
+      "steps": [
+        {
+          "mean_q": 128,
+          "mean_k": 128,
+          "population_covariance": 0.0,
+          "exact_pairs": 65536,
+          "mean_product_pairs": 65536,
+          "padded_pair_slots": 65536,
+          "active_query_tokens": 512,
+          "active_key_tokens": 512,
+          "exact_flops": 234881024,
+          "mean_product_flops": 234881024,
+          "biomor_eq10_exact": 167772160
+        },
+        {
+          "mean_q": 64,
+          "mean_k": 64,
+          "population_covariance": 2560.0,
+          "exact_pairs": 26624,
+          "mean_product_pairs": 16384,
+          "padded_pair_slots": 65536,
+          "active_query_tokens": 256,
+          "active_key_tokens": 256,
+          "exact_flops": 114294784,
+          "mean_product_flops": 109051904,
+          "biomor_eq10_exact": 80740352
+        },
+        {
+          "mean_q": 32,
+          "mean_k": 32,
+          "population_covariance": 640.0,
+          "exact_pairs": 6656,
+          "mean_product_pairs": 4096,
+          "padded_pair_slots": 16384,
+          "active_query_tokens": 128,
+          "active_key_tokens": 128,
+          "exact_flops": 53739520,
+          "mean_product_flops": 52428800,
+          "biomor_eq10_exact": 36962304
+        },
+        {
+          "mean_q": 16,
+          "mean_k": 16,
+          "population_covariance": 160.0,
+          "exact_pairs": 1664,
+          "mean_product_pairs": 1024,
+          "padded_pair_slots": 4096,
+          "active_query_tokens": 64,
+          "active_key_tokens": 64,
+          "exact_flops": 26017792,
+          "mean_product_flops": 25690112,
+          "biomor_eq10_exact": 17629184
+        }
+      ],
+      "exact_pairs": 100480,
+      "mean_product_pairs": 87040,
+      "padded_pair_slots": 151552,
+      "exact_flops": 428933120,
+      "mean_product_flops": 422051840,
+      "executed_padded_pair_slots": 130048,
+      "params": 196608,
+      "max_abs_output_difference": 4.76837158203125e-07,
+      "compact_ms": [
+        11.513953000019228,
+        7.51954599999749,
+        8.338409999993246,
+        11.87590899999691,
+        9.36453999997866,
+        7.993756000018948,
+        10.794923999981165,
+        13.511066999996046,
+        8.827168999999913,
+        8.2431189999852,
+        13.344512000003306,
+        9.787093999989338
+      ],
+      "compact_median_ms": 9.575816999984,
+      "padded_ms": [
+        9.781494999998586,
+        8.837564000003795,
+        9.736018000012336,
+        10.685286000011729,
+        9.989479000012125,
+        10.28927799998769,
+        12.080367999999453,
+        10.171686999996155,
+        11.520689999997558,
+        8.169194000004154,
+        12.235043999993422,
+        8.713631999995641
+      ],
+      "padded_median_ms": 10.08058300000414
+    }
+  }
+}

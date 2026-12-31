@@ -1,0 +1,225 @@
+{
+  "model": "recamplify-1m",
+  "checkpoint_repo": "chandar-lab/recamplify",
+  "revision": "8cd7242bab2476825f52aacf784882139c309468",
+  "weight_sha256": "ae03c7b735d0562f969b51de154291da69fab5a0f4748ddcea1bed8267a96750",
+  "code_sha256": {
+    "amplify.py": "d7852d6ae8518098bd0e497c7bc7771a78be47f74c88a1b170cfcb3708959930",
+    "recamplify.py": "c34b3af489eb00df95e5f7f7a129b390be03b32859ebbe7e2e2364f67d018c3c",
+    "tokenizer.py": "4ff7dc8af3931f32fd9a4ed78067f7f70f9a9fa3ac86bb50e5e5e8672766948e"
+  },
+  "fixture_sha256": {
+    "P69905.fasta": "aecc3cb75f840f242f6b4489d501384d0c50cf0d61a8dab5a1dab81a80aa4bae",
+    "P68871.fasta": "a976e8ef07b298781398d4a66d52ddf13b796e991baa7e4e499732ecc6689107"
+  },
+  "environment": {
+    "torch": "2.16.0+cpu",
+    "transformers": "4.57.6",
+    "python": "3.12.16",
+    "device": "cpu",
+    "threads": 2,
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "repeats": 3
+  },
+  "unique_parameters": 154918112,
+  "unique_stem_layers": 2,
+  "unique_exit_layers": 2,
+  "unique_repeated_layers": 10,
+  "width": 960,
+  "ff": 2560,
+  "rows": [
+    {
+      "layout": "uniform",
+      "residue_lengths": [
+        64,
+        64
+      ],
+      "token_lengths": [
+        66,
+        66
+      ],
+      "batch_shape": [
+        2,
+        66
+      ],
+      "limit_cycles": 1,
+      "reported_expected_cycles": null,
+      "executed_recursion_cycles_excluding_readout": 1,
+      "executed_unique_core_readout_calls": 10,
+      "physical_layer_calls": 24,
+      "valid_token_layer_slots": 3168,
+      "padded_token_layer_slots": 3168,
+      "valid_attention_pair_slots": 209088,
+      "padded_attention_pair_slots": 209088,
+      "dense_gemm_flop_proxy": 70873989120,
+      "condition_peak_cuda_allocated_bytes": null,
+      "ms": [
+        734.1361890000258,
+        636.4476400000001,
+        563.5373920000006
+      ],
+      "median_ms": 636.4476400000001
+    },
+    {
+      "layout": "uniform",
+      "residue_lengths": [
+        64,
+        64
+      ],
+      "token_lengths": [
+        66,
+        66
+      ],
+      "batch_shape": [
+        2,
+        66
+      ],
+      "limit_cycles": 2,
+      "reported_expected_cycles": null,
+      "executed_recursion_cycles_excluding_readout": 2,
+      "executed_unique_core_readout_calls": 10,
+      "physical_layer_calls": 34,
+      "valid_token_layer_slots": 4488,
+      "padded_token_layer_slots": 4488,
+      "valid_attention_pair_slots": 296208,
+      "padded_attention_pair_slots": 296208,
+      "dense_gemm_flop_proxy": 100404817920,
+      "condition_peak_cuda_allocated_bytes": null,
+      "ms": [
+        800.4214609999849,
+        1074.7208450000016,
+        1218.7282429999868
+      ],
+      "median_ms": 1074.7208450000016
+    },
+    {
+      "layout": "uniform",
+      "residue_lengths": [
+        64,
+        64
+      ],
+      "token_lengths": [
+        66,
+        66
+      ],
+      "batch_shape": [
+        2,
+        66
+      ],
+      "limit_cycles": 4,
+      "reported_expected_cycles": null,
+      "executed_recursion_cycles_excluding_readout": 4,
+      "executed_unique_core_readout_calls": 10,
+      "physical_layer_calls": 54,
+      "valid_token_layer_slots": 7128,
+      "padded_token_layer_slots": 7128,
+      "valid_attention_pair_slots": 470448,
+      "padded_attention_pair_slots": 470448,
+      "dense_gemm_flop_proxy": 159466475520,
+      "condition_peak_cuda_allocated_bytes": null,
+      "ms": [
+        1239.4263179999996,
+        1150.199705999995,
+        1222.4659489999965
+      ],
+      "median_ms": 1222.4659489999965
+    },
+    {
+      "layout": "heterogeneous",
+      "residue_lengths": [
+        32,
+        96
+      ],
+      "token_lengths": [
+        34,
+        98
+      ],
+      "batch_shape": [
+        2,
+        98
+      ],
+      "limit_cycles": 1,
+      "reported_expected_cycles": null,
+      "executed_recursion_cycles_excluding_readout": 1,
+      "executed_unique_core_readout_calls": 10,
+      "physical_layer_calls": 24,
+      "valid_token_layer_slots": 3168,
+      "padded_token_layer_slots": 4704,
+      "valid_attention_pair_slots": 258240,
+      "padded_attention_pair_slots": 460992,
+      "dense_gemm_flop_proxy": 105815162880,
+      "condition_peak_cuda_allocated_bytes": null,
+      "ms": [
+        1189.6091039999988,
+        1461.705338999991,
+        1632.7313009999784
+      ],
+      "median_ms": 1461.705338999991
+    },
+    {
+      "layout": "heterogeneous",
+      "residue_lengths": [
+        32,
+        96
+      ],
+      "token_lengths": [
+        34,
+        98
+      ],
+      "batch_shape": [
+        2,
+        98
+      ],
+      "limit_cycles": 2,
+      "reported_expected_cycles": null,
+      "executed_recursion_cycles_excluding_readout": 2,
+      "executed_unique_core_readout_calls": 10,
+      "physical_layer_calls": 34,
+      "valid_token_layer_slots": 4488,
+      "padded_token_layer_slots": 6664,
+      "valid_attention_pair_slots": 365840,
+      "padded_attention_pair_slots": 653072,
+      "dense_gemm_flop_proxy": 149904814080,
+      "condition_peak_cuda_allocated_bytes": null,
+      "ms": [
+        1138.417847999989,
+        1482.5039449999906,
+        1212.4647400000015
+      ],
+      "median_ms": 1212.4647400000015
+    },
+    {
+      "layout": "heterogeneous",
+      "residue_lengths": [
+        32,
+        96
+      ],
+      "token_lengths": [
+        34,
+        98
+      ],
+      "batch_shape": [
+        2,
+        98
+      ],
+      "limit_cycles": 4,
+      "reported_expected_cycles": null,
+      "executed_recursion_cycles_excluding_readout": 4,
+      "executed_unique_core_readout_calls": 10,
+      "physical_layer_calls": 54,
+      "valid_token_layer_slots": 7128,
+      "padded_token_layer_slots": 10584,
+      "valid_attention_pair_slots": 581040,
+      "padded_attention_pair_slots": 1037232,
+      "dense_gemm_flop_proxy": 238084116480,
+      "condition_peak_cuda_allocated_bytes": null,
+      "ms": [
+        2727.2758470000153,
+        3283.418310000002,
+        3202.2616950000042
+      ],
+      "median_ms": 3202.2616950000042
+    }
+  ],
+  "process_peak_rss_kib_linux": 994300
+}
