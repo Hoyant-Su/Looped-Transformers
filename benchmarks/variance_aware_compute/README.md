@@ -43,3 +43,18 @@ The two UniProt reviewed hemoglobin sequences are [P69905](https://www.uniprot.o
 A JSON input to `account.py --trace path.json` has `queries` and optional `keys` matrices: rows are the same examples at all steps, columns are recursion steps. Exited samples contribute zero, not missing entries. Counts are full bidirectional attention dimensions; for causal/block-sparse attention, supply actual admitted pair counts in a separate analysis. The general quadratic work is proportional to sum(Q*K), not necessarily sum(Q²). All reported analytical FLOPs count multiply-add as two operations; reference block uses full Q/K/V/O projections and two-linear FFN. The recAMPLIFY proxy instead uses three SwiGLU matrices. Proxies omit normalization, softmax, nonlinearities, bias, routing, gather/scatter, masking, and memory traffic; no claim of hardware-measured FLOPs.
 
 See [the compact analytical note](analysis.md) for the results, exact correction, and survey implications. Each JSON contains the individual latency samples and run metadata. Timings are illustrative single-host medians, not universal speedups; CPU virtual-machine contention is possible. The CPU RSS value is a process-level high-water mark including model loading, not per-condition activation or KV memory. CUDA memory is null for CPU. For MoR/bioMoR released routes, see analytical note: no fabricated traces or checkpoint timings.
+
+## Citation
+
+If you use this benchmark or survey in your research, please cite:
+
+```bibtex
+@misc{su2026looped,
+  title        = {A Survey of Looped Transformers},
+  author       = {Su, Haoyang},
+  year         = {2026},
+  howpublished = {HAL preprint hal-05922742},
+  doi          = {10.6084/m9.figshare.35397742},
+  url          = {https://hal.science/hal-05922742}
+}
+```
